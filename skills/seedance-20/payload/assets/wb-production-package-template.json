@@ -1,0 +1,37 @@
+{
+  "project_id": "",
+  "clip_id": "",
+  "language": "zh",
+  "provider_controlled": true,
+  "duration_s": null,
+  "aspect_ratio": null,
+  "generation_authorized": false,
+  "max_cost": null,
+  "max_cost_status": "unset",
+  "narration_original": null,
+  "total_duration_s": 0,
+  "shots": [
+    {
+      "shot_id": "S01",
+      "start_s": 0,
+      "end_s": 0,
+      "camera": "",
+      "action": "",
+      "visual": "",
+      "light": "",
+      "last_frame": "",
+      "narration_segments": [],
+      "source": ["user_brief"],
+      "cta": null
+    }
+  ],
+  "continuity": {
+    "anchor": "",
+    "locked": ["光线", "人物", "站位"]
+  },
+  "qc": {
+    "scorecard": null,
+    "attempt_budget": null,
+    "known_risks": ["未渲染，效果未验证"]
+  }
+}
